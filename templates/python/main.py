@@ -1,4 +1,8 @@
 
+def dbg(x):
+    print(x)
+    return x
+
 def load_data():
     lines = []
     with open("data.txt", "r") as f:
